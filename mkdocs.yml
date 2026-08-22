@@ -2,7 +2,7 @@ site_name: SwiftWing 产品与开发文档中心
 site_description: 迅翼 SwiftWing 固定翼与 VTOL 无人机产品选型、整机手册、配件、仿真和开发资源统一入口
 site_author: SwiftWing 团队
 site_url: https://swiftwing001.github.io/SwiftWing-Official-Site/
-copyright: Copyright &copy; 2026 深圳市牧空创新科技有限公司
+copyright: Copyright © 2026 深圳市牧空创新科技有限公司
 
 theme:
   name: readthedocs
