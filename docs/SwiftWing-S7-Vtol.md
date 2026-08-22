@@ -1,7 +1,5 @@
-# SwiftWing-S7-Vtol
+# S7 VTOL 文档入口
 
-![1](./image/1763365405441.png)
+此页面的产品介绍已整合到新版 [S7 VTOL 概览](platforms/s7.md)。
 
-[点击跳转到SwiftWing-S7-Vtol产品介绍](https://swiftwing001.github.io/SwiftWing-S7-Vtol-Tutorial/)
-
-[淘宝链接](https://item.taobao.com/item.htm?id=961659263779&mi_id=0000Sa1VPZOVy9whirrgsC-nwjuclAiSNr3kQ47LhWySjAA&spm=tbpc.mytb_itemcollect.item.goods&upStreamPrice=58800)
+[进入 S7 完整手册](https://swiftwing001.github.io/SwiftWing-S7-Vtol-Tutorial/){ .md-button .md-button--primary }

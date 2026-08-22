@@ -1,5 +1,5 @@
-## 迅翼SwiftWing仿真平台
+# SwiftWing 仿真平台文档入口
 
-![0](./image/arc.png)
+此页面的介绍已整合到新版 [SwiftWing 仿真平台](simulation/index.md)。
 
-[点击跳转到迅翼SwiftWing仿真平台](https://swiftwing001.github.io/swiftwing-simulation-tutorial/)
+[进入仿真平台完整文档](https://swiftwing001.github.io/swiftwing-simulation-tutorial/){ .md-button .md-button--primary }
